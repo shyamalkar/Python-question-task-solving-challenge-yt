@@ -7,3 +7,5 @@ print(result)
 print("Result")
 
 'i am a mystry box for almost anyone '
+
+"I hope  i clear most of the condition"
