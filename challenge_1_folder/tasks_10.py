@@ -5,4 +5,4 @@ number = float(number)
 print("New type:", type(number))
 print("Number raised to the power of 3:", number ** 3 )
 
-print("")
+print("I watch you"0
