@@ -14,7 +14,6 @@ magic_number = fav_number * 3
 
 # Draft and output the story
 
-
 story  = f"""
 One day , the {adjective} {animal} appeared in {place}. 
 Everyone was scared untill the brave hero, {hero_name}, arrived.
@@ -32,3 +31,4 @@ celebrated the legendary {hero_name} and the amazing {adjective} adventure !
 print("\n ======= MAD LIBS STORY ====== ")
 print(story)
 
+print("In this repository i will teach you that now the exist repo")
