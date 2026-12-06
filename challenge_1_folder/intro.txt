@@ -1,2 +1,2 @@
-"Python 10 technical programming question given by Gemini"
+"Python 10 tchnical programming question given by Gemini"
 print("Write anything") " i really don't know "
