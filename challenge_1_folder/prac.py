@@ -4,4 +4,4 @@ f = np.std(n)
 print(f
 
 
-"it's reallly make for you tube channel 
+"it's reallly make for you tube chan
