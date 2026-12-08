@@ -2,8 +2,8 @@
  Calculate and print its area using the formula: Area = π × r². Use π ≈ 3.14159 and convert the input string to a float.
 """
 
-# circle area calculator (arithmetic)
-pi = 3.14159
+# circle area calculator (arithmetic) rediculus
+pi = 3.14159  
 
 
 radius = float(input("Enter the radius of the circle:"))
