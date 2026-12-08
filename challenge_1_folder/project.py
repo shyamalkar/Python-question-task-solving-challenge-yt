@@ -18,9 +18,6 @@ story  = f"""
 One day , the {adjective} {animal} appeared in {place}. 
 Everyone was scared untill the brave hero, {hero_name}, arrived.
 
-
-
-
 using the magical number {magic_number}, {hero_name} defeated the {animal} and saved {place}. 
 
  
@@ -32,3 +29,5 @@ print("\n ======= MAD LIBS STORY ====== ")
 print(story)
 
 print("In this repository i will teach you that now the exist repo")
+
+"this i a perfect text"
