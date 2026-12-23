@@ -18,3 +18,6 @@ result2 = ( a * ( b + c)) / ( d - e )
 print("Result using parentheses:", result20
 
 print("In this repostiori t")
+
+
+# operator is one of the best text generation  .
