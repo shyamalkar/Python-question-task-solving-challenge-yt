@@ -4,4 +4,4 @@ f = np.std(n)
 print(f
 
 
-"it's reallly make for you tube chan'
+# This is made for if anycode not working anyway , we come here and write the code.  
