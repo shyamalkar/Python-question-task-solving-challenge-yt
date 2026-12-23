@@ -30,4 +30,4 @@ print(story)
 
 print("In this repository i will teach you that now the exist repo")
 
-"this i a perfect text"
+
