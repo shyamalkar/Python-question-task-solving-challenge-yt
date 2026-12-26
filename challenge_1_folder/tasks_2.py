@@ -21,3 +21,7 @@ print("In this repostiori t")
 
 
 # operator is one of the best text generation  .
+
+
+      
+# This line delete soon , 26/12/26
