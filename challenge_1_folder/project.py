@@ -14,6 +14,7 @@ magic_number = fav_number * 3
 
 # Draft and output the story
 
+# This line delete soon , 26/12/26
 story  = f"""
 One day , the {adjective} {animal} appeared in {place}. 
 Everyone was scared untill the brave hero, {hero_name}, arrived.
