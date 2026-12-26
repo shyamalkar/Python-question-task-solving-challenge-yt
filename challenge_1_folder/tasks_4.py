@@ -11,3 +11,7 @@ print("Result")
 "I hope  i clear most of the condition"
 
 # This is cool . 
+
+
+
+# This line delete soon , 26/12/26
