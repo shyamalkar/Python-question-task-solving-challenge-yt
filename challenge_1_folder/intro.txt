@@ -7,5 +7,3 @@ print("Write anything") " i really don't know "
 # This line delete soon , 26/12/26
 # 
 One of the best antribute in this year .  
-
-# This is the intro of this video . 
