@@ -7,8 +7,3 @@ print(f"fahrenheit: {fahrenhrit} F")
 print(f"Celsius: {celsius:.2f} C")
 
 Print("i want to change something')
-
-
-
-      
-# This line delete soon , 26/12/26
