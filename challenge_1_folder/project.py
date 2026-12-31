@@ -11,9 +11,7 @@ hero_name = str(input("Enter a hero name:"))
 fav_number = int(input("Enter your fevorite number:")) 
 magic_number = fav_number * 3 
 
-
-# Draft and output the story
-
+# Draft he output story 
 # This line delete soon , 26/12/26
 story  = f"""
 One day , the {adjective} {animal} appeared in {place}. 
