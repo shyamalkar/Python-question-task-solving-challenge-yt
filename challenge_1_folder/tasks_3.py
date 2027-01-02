@@ -7,3 +7,7 @@ print(f"fahrenheit: {fahrenhrit} F")
 print(f"Celsius: {celsius:.2f} C")
 
 Print("i want to change something')
+
+
+      
+#TOday date is :2/12/27 
