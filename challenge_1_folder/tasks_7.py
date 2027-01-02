@@ -7,3 +7,7 @@ result = (word +  " ") * number
 print(result.strip())
 
 
+
+
+
+#TOday date is :2/12/27 
